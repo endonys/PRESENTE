@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Mensagem</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background: #0b0b0b;
+      color: white;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    #star-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: black;
+    }
+
+    .caixa-mensagem {
+      max-width: 700px;
+      margin: auto;
+      margin-top: 80px;
+      padding: 40px;
+      background-color: rgba(17, 17, 17, 0.85);
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 60, 60, 0.3);
+      line-height: 1.7;
+      font-size: 18px;
+      text-align: left;
+    }
+
+    .titulo-final {
+      font-size: 36px;
+      margin-bottom: 30px;
+      color: #ff3c3c;
+      text-align: center;
+    }
+
+    #btn-final {
+      margin-top: 30px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff3c3c;
+      color: white;
+      cursor: pointer;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* TELA FINAL */
+    #tela-final {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .linha {
+      opacity: 0;
+      margin-bottom: 15px;
+      font-size: 18px;
+      text-align: center;
+      transition: opacity 1s;
+    }
+
+    #fechar-final {
+      margin-top: 25px;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff3c3c;
+      color: white;
+      cursor: pointer;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TEXTO GRANDE -->
+  <div class="caixa-mensagem">
+
+    <h1 class="titulo-final">Feliz Aniversário, Meu Amor💜</h1>
+
+    <p>
+      Hoje é o seu dia, e eu só quero te dizer o quanto eu admiro você. Durante todos esses anos que estive ao seu lado, pude testemunhar tudo que você enfrentou: as lutas que ninguém vê, as noites difíceis em que o choro e os pensamentos te dominavam, os momentos em que parecia impossível continuar. Mas você nunca desistiu.
+
+      Você seguiu em frente, mesmo quando parecia pesado demais ou impossível. Cada conquista sua, cada passo que você deu, mostra a força e a coragem que você tem. Hoje é dia de celebrar não só mais um ano da sua vida, mas tudo que você é e tudo que conquistou para chegar até aqui.
+
+      Que este novo ano seja cheio de momentos bons, alegrias e tudo que faz você sorrir de verdade. Porque o seu sorriso é o que me dá forças para seguir todos os dias. Nós passamos por tantas coisas juntos, e eu tenho certeza de que você foi, sem dúvida alguma, a melhor coisa que me aconteceu. Você foi o meu inesperado mais esperado.
+
+      Tenho tanto orgulho de você, meu bem. A cada dia que passa, tenho ainda mais certeza de que é você que eu quero na minha vida, ao meu lado. Eu te amo muito e simplesmente não saberia expressar tudo isso apenas em palavras. Obrigado por ser essa menina tão incrível e maravilhosa.
+
+      Tudo em você me cativa, me encanta e me fascina. Eu te vejo como você realmente é: uma menina doce, gentil, carinhosa, amorosa, cuidadosa e esforçada. Mesmo quando está cansada, você segue em frente. Quero que você saiba que eu estarei ao seu lado até o fim, não importa o que aconteça — fizemos um contrato, kakakaka.
+
+      Eu te amo com toda a minha alma e todo o meu ser. Feliz aniversário, minha gatinha dos olhinhos brilhantes. Obrigado por tudo e por fazer parte da minha vida. Você sempre poderá contar comigo, independente de qualquer coisa. Quero te proporcionar toda a felicidade do mundo, porque você merece isso e muito mais.
+
+      Parabéns, meu amor. Te amo demais.
+    </p>
+
+    <button id="btn-final">Tem mais uma coisa...</button>
+
+  </div>
+
+  <!-- TELA FINAL -->
+  <div id="tela-final">
+    <div id="star-background"></div>
+
+    <div class="caixa-mensagem">
+
+      <h1 class="titulo-final">...</h1>
+
+      <div id="texto-final">
+        <p class="linha">Depois de tudo…</p>
+        <p class="linha">de tudo que a gente viveu, de tudo que você enfrentou, de tudo que eu vi em você…</p>
+        <p class="linha">eu não tenho mais dúvida nenhuma.</p>
+        <p class="linha"><strong>É você.</strong></p>
+        <p class="linha">Não importa o que aconteça...</p>
+        <p class="linha">é com você que eu quero estar.</p>
+        <p class="linha">Porque você não é só especial pra mim…</p>
+        <p class="linha"><strong>você é essencial.</strong></p>
+        <p class="linha">Você mudou tudo.</p>
+        <p class="linha">Meu jeito de ver, de sentir, de viver.</p>
+        <p class="linha">E no meio de tudo isso...</p>
+        <p class="linha">eu encontrei você.</p>
+        <p class="linha">E eu escolheria você de novo.</p>
+        <p class="linha">E de novo.</p>
+        <p class="linha">E de novo.</p>
+        <p class="linha"><strong>Eu te amo com tudo que eu sou.</strong></p>
+        <p class="linha">Feliz aniversário, meu amor. 💖</p>
+      </div>
+
+      <button id="fechar-final">Fechar</button>
+
+    </div>
+  </div>
+
+  <!-- ÁUDIO -->
+  <audio id="musica-final" src="sweet.mp3"></audio>
+
+  <script>
+    document.getElementById("btn-final").onclick = () => {
+      document.getElementById("tela-final").style.display = "block";
+
+      const musica = document.getElementById("musica-final");
+
+      musica.volume = 0;
+      musica.play();
+
+      // fade-in da música
+      let volume = 0;
+      const fade = setInterval(() => {
+        if (volume < 0.4) {
+          volume += 0.02;
+          musica.volume = volume;
+        } else {
+          clearInterval(fade);
+        }
+      }, 200);
+
+      const linhas = document.querySelectorAll('.linha');
+
+      // delay sincronizado com intro da música
+      const delayInicial = 3000;
+
+      linhas.forEach((linha, i) => {
+        setTimeout(() => {
+          linha.style.opacity = 1;
+        }, delayInicial + (i * 1400));
+      });
+
+      iniciarEstrelas();
+    };
+
+    document.getElementById("fechar-final").onclick = () => {
+      window.location.href = "index.html";
+    };
+
+    function iniciarEstrelas() {
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+      document.getElementById('star-background').appendChild(canvas);
+
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      let stars = [];
+
+      for (let i = 0; i < 150; i++) {
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.5,
+          s: Math.random() * 0.5 + 0.2
+        });
+      }
+
+      function animar() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        stars.forEach(star => {
+          star.y -= star.s;
+          if (star.y < 0) star.y = canvas.height;
+
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+          ctx.fillStyle = "white";
+          ctx.fill();
+        });
+
+        requestAnimationFrame(animar);
+      }
+
+      animar();
+    }
+  </script>
+
+</body>
+</html>
